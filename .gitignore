@@ -1,0 +1,14 @@
+**/bin/
+**/obj/
+dist/
+tests/.tmp.*
+.DS_Store
+.vscode/
+.idea/
+.vs/
+*.user
+*.log
+*.dll
+*.pdb
+*.zip
+__pycache__/
